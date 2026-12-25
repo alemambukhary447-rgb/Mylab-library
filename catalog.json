@@ -1,0 +1,17 @@
+{
+    "version": 1,
+    "updated_at": "2026-12-25T16:57:05Z",
+    "items": [
+        {
+            "id": "local-4",
+            "title": "Hematology Learning Guide",
+            "description": "",
+            "category": "HEMATOLOGY",
+            "academic_year": null,
+            "subject": "Hematology",
+            "item_type": "pdf",
+            "file_url": "https://github.com/alemambukhary447-rgb/Mylab-library/releases/download/V1/Hematology-Learning-Guide.pdf",
+            "is_active": true
+        }
+    ]
+}
