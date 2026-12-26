@@ -1,6 +1,6 @@
 {
-    "version": 1,
-    "updated_at": "2026-12-25T16:57:05Z",
+    "version": 2,
+    "updated_at": "2026-12-26T09:56:30Z",
     "items": [
         {
             "id": "local-4",
@@ -11,6 +11,17 @@
             "subject": "Hematology",
             "item_type": "pdf",
             "file_url": "https://github.com/alemambukhary447-rgb/Mylab-library/releases/download/V1/Hematology-Learning-Guide.pdf",
+            "is_active": true
+        },
+        {
+            "id": "7cca8221-f154-4857-8900-f9933719cb94",
+            "title": "Rodak - Clinical hematology atlas",
+            "description": "hematology",
+            "category": "HEMATOLOGY",
+            "academic_year": null,
+            "subject": "hematology",
+            "item_type": "pdf",
+            "file_url": "https://github.com/alemambukhary447-rgb/Mylab-library/releases/download/library-assets/Rodak.pdf",
             "is_active": true
         }
     ]
