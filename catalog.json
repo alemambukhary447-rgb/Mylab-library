@@ -1,6 +1,6 @@
 {
-    "version": 2,
-    "updated_at": "2026-12-26T09:56:30Z",
+    "version": 3,
+    "updated_at": "2026-12-27T19:26:19Z",
     "items": [
         {
             "id": "local-4",
@@ -22,6 +22,17 @@
             "subject": "hematology",
             "item_type": "pdf",
             "file_url": "https://github.com/alemambukhary447-rgb/Mylab-library/releases/download/library-assets/Rodak.pdf",
+            "is_active": true
+        },
+        {
+            "id": "30c64aa8-0e7b-4c4f-98f6-d13622fa934c",
+            "title": "Bailey & Scott's Diagnostic Microbiology+14thps",
+            "description": "microbiology",
+            "category": "MICROBIOLOGY",
+            "academic_year": null,
+            "subject": "microbiology",
+            "item_type": "pdf",
+            "file_url": "https://github.com/alemambukhary447-rgb/Mylab-library/releases/download/library-assets/Bailey-Scott-s-Diagnostic-Microbiology-14thps.pdf",
             "is_active": true
         }
     ]
